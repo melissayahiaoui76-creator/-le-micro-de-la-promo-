@@ -1,3 +1,7 @@
+<<<<<<< HEAD
 Episode 1: alternance, le vrai bilan
+=======
+Episode 1: survivre a sa premiere annee d'alternance
+>>>>>>> 0c9144dc1ab009b20317de53256efb552a7ff2d4
 Episode 2: les assos qui font bouger le campus
 Episode 3: apres le diplome
